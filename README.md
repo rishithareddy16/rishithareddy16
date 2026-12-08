@@ -1,6 +1,6 @@
 # 👋 Hello, World! I'm Rishitha!
 
-Welcome to my GitHub profile! I'm a passionate 3rd-year B.Tech student specializing in **Computer Science with a focus on Cybersecurity**. I love exploring the intersection of technology, creativity, and security. Whether it's coding, designing, or securing systems, I'm always up for a challenge!
+Welcome to my GitHub profile! I'm a passionate B.Tech student specializing in **Computer Science with a focus on Cybersecurity**. I love exploring the intersection of technology, creativity, and security. Whether it's coding, designing, or securing systems, I'm always up for a challenge!
 
 ---
 
